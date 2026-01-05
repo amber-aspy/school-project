@@ -1,0 +1,92 @@
+body {
+    background-color: #f5f5f5; /*light gray*/
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    color: #2E8B57; /* dark green */
+    font-family: 'Arial', sans-serif;
+}
+
+.skills-section {
+    background-color: #e0f7fa; /* light cyan*/
+    padding: 10px;
+    border-radius: 5px;
+   
+}
+
+#current-date {
+    color: white
+    font-weight: bold;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.skills-section ul li {
+    color: #00796b; /* teal */
+    margin-bottom: 5px;
+    font-style: italic;
+}
+
+nav a {
+    color: #333;
+    text-decoration: none;
+    padding: 5px 10px;
+}
+
+nav a:hover {
+    color: #ffffff;
+    background-color: #4CAF50;
+    border-radius: 3px;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+nav ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+nav ul li {
+    margin-bottom: 5px;
+}
+
+.skills-section ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+section {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+h1, h2 {
+    font-family: 'Georgia', serif;
+    color: #2E8B57; /* dark green */
+}
+
+h3 {
+    font-family: 'Arial', sans-serif;
+    color: #333333; /* dark gray */
+    font-style: italic;
+}
+
+p {
+    font-family: 'Verdana', sans-serif;
+    color: #555555; /* medium gray */
+    line-height: 1.5;
+}
